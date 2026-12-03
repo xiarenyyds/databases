@@ -12,6 +12,6 @@
 
 下载完成后，主程序校验数据库类型、结构和完整性，通过后完整替换对应本地数据库；本地新增、修改与删除的结果也会被替换。下载或校验失败保留原库。
 
-[使用说明](docs/INSTALLATION.md) · [更新日志](CHANGELOG.md)
+[使用说明](docs/INSTALLATION.md) · [更新日志](https://github.com/xiarenyyds/databases/releases)
 
-主程序安装包：[MDCx-Rust](https://github.com/xiarenyyds/MDCx-Rust)；Emby 插件：[MediaAssistant](https://github.com/xiarenyyds/MediaAssistant)。
+主程序安装包：[MDCx-Rust](https://github.com/xiarenyyds/MDCx-Rust)；Emby／Jellyfin 插件：[MediaAssistant](https://github.com/xiarenyyds/MediaAssistant)。

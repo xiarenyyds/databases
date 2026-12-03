@@ -16,4 +16,4 @@
 
 手动下载的用户可同时获取 `SHA256SUMS.txt` 核对文件是否完整。Linux 使用 `sha256sum -c SHA256SUMS.txt`，macOS 使用 `shasum -a 256 -c SHA256SUMS.txt`，Windows 使用 PowerShell 的 `Get-FileHash` 与清单对照。
 
-说明与更新日志保存在仓库，发布附件仅包含三个 SQLite 文件与校验清单。
+使用说明保存在仓库，更新内容见 [Releases](https://github.com/xiarenyyds/databases/releases)。发布附件仅包含三个 SQLite 文件与校验清单。
